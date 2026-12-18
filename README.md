@@ -66,7 +66,9 @@ I aim to contribute practical business understanding, careful analysis,
 and clear communication while continuing to develop my technical skills.
 
 ## 📂 Featured Projects
-### Banking Campaign Performance & Contact Strategy
+
+<details>
+<summary><strong>🏦 Bank Marketing Campaign</strong></summary>
 
 **Domain:** Banking, Marketing Analytics, and Customer Segmentation  
 **Tools:** SQL Server, DBeaver, Power BI, DAX  
@@ -190,7 +192,10 @@ dashboard, dashboard screenshots, and detailed insights and recommendations.
 
 [View Project and Supporting Files](./banking-campaign-performance/)
 
-### Consumer Loan Delinquency & Roll-rate Analysis
+</details>
+
+<details>
+<summary><strong>💳 Consumer Loan Risk Analysis</strong></summary>
 
 **Domain:** Consumer Lending and Credit Risk Analytics  
 **Tools:** SQL Server, DBeaver, Power BI, DAX  
@@ -272,7 +277,10 @@ transition-result data, and written insights and recommendations.
 [SQL Analysis](./consumer-loan-risk-analysis/analysis.sql) |
 [Key Insights](./consumer-loan-risk-analysis/insights.md)
 
-### 🍔 U.S. Fast-Food Sales & Franchise Performance
+</details>
+
+<details>
+<summary><strong>🍔 U.S. Fast-Food Sales & Franchise Performance</strong></summary>
 
 **Domain:** Retail & Food Service  
 **Tools:** Power BI, DAX, Microsoft Excel  
@@ -394,6 +402,8 @@ This highlights how significant contraction within a large chain can offset expa
 - [Dataset Source — Kaggle](https://www.kaggle.com/datasets/iamsouravbanerjee/top-50-fastfood-chains-in-usa)
 
 🔗 [**View Project**](fast-food-chain-analysis)
+
+</details>
 
 ---
 
