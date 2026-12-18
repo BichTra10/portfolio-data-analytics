@@ -272,6 +272,131 @@ transition-result data, and written insights and recommendations.
 [SQL Analysis](./consumer-loan-risk-analysis/analysis.sql) |
 [Key Insights](./consumer-loan-risk-analysis/insights.md)
 
+### 🍔 U.S. Fast-Food Sales & Franchise Performance
+
+**Domain:** Retail & Food Service  
+**Tools:** Power BI, DAX, Microsoft Excel  
+**Dataset:** Top 50 Fast-Food Chains in USA (Kaggle)
+
+A business analytics project examining sales performance, store productivity, franchise ownership, and network expansion across 50 major U.S. fast-food chains, representing $248.25 billion in systemwide sales and 158,370 reported stores in 2021.
+
+#### 🎯 Project Objectives
+
+- Identify leading fast-food chains by systemwide sales and average unit sales.
+- Examine sales concentration and competitive positioning.
+- Evaluate the relationship between store network size and sales performance.
+- Compare franchise and company-owned business models.
+- Identify expansion and contraction patterns across major chains.
+- Develop actionable business recommendations based on analytical findings.
+
+#### 🛠️ My Work
+
+- Prepared and validated chain-level sales and operational data.
+- Developed DAX measures to evaluate sales, store productivity, ownership structure, and network growth.
+- Derived 2020 store counts from reported 2021 units and net unit changes.
+- Identified and documented inconsistencies in store ownership data.
+- Designed a two-page interactive Power BI dashboard.
+- Translated analytical findings into practical business recommendations.
+
+#### 📊 Dashboard Pages
+
+**Page 1 — Sales & Store Performance**
+
+- Systemwide sales and store productivity KPIs
+- Top 10 chains by systemwide sales
+- Top 10 chains by average unit sales
+- Sales versus store network size
+- Sales concentration among leading brands
+
+**Page 2 — Franchise Model & Growth Strategy**
+
+- Franchise ownership and store network KPIs
+- Franchise rate by chain
+- Store ownership structure
+- Store network growth from 2020 to 2021
+- Top expanding and contracting chains
+
+#### 🔍 Selected Findings
+
+**1. Sales Concentration & Competitive Positioning**
+
+- The five largest chains account for **44.58%** of total sample sales despite representing only 10% of the analyzed brands.
+- McDonald's leads systemwide sales at **$45.96B**, followed by Starbucks at **$24.30B**.
+- Together, these two brands contribute approximately **$70.26B**, equivalent to **28.30%** of total sample sales.
+
+These findings demonstrate substantial sales concentration among leading brands, although revenue dominance does not necessarily indicate superior operational productivity.
+
+**2. Store Productivity vs. Network Scale**
+
+- Aggregate sales per store reach **$1.57M**, while the unweighted mean of reported chain-level average unit sales is **$1.86M**.
+- Chick-fil-A achieves the highest reported average unit sales at **$6.10M**, followed by Raising Cane's at $4.89M and Krispy Kreme at $4.00M.
+- Chick-fil-A's reported AUV is approximately **78% higher** than McDonald's reported AUV of $3.42M.
+
+The comparison highlights that a larger store network does not necessarily generate stronger unit-level sales performance.
+
+**3. Franchise Ownership & Business Models**
+
+- Franchised stores represent **84.10%** of classified stores, compared with 15.90% for company-owned stores.
+- Dunkin', Subway, and Dairy Queen operate fully franchised networks in the dataset.
+- Starbucks has a franchise rate of approximately **42.1%**, reflecting a different ownership structure.
+
+Differences in franchise ownership may influence procurement arrangements, operational decision-making, and expansion strategies.
+
+**4. Store Network Expansion & Contraction**
+
+- Total reported store count increased from **156,885 to 158,370**, representing net growth of **1,485 stores (+0.95%)**.
+- 37 out of 50 chains expanded, equivalent to **74%** of the analyzed brands.
+- Despite widespread expansion, aggregate store network growth remained below 1%.
+
+The proportion of expanding chains alone does not fully reflect overall network growth, as the magnitude of store additions and closures also matters.
+
+**5. Impact of Major Chain Contraction**
+
+- Jersey Mike's leads absolute expansion with **246 additional stores**, followed by McDonald's with 244 and Domino's with 205.
+- The five largest expanding chains collectively added **1,096 stores**.
+- Subway contracted by **1,043 stores**, equivalent to approximately **95.2%** of those combined additions.
+
+This highlights how significant contraction within a large chain can offset expansion among other leading operators.
+
+#### 💡 Business Recommendations
+
+- **Prioritize store productivity:** Evaluate unit-level sales, operating costs, and profitability alongside network size before making expansion decisions.
+- **Benchmark operational performance:** Investigate the factors behind high reported average unit sales at chains such as Chick-fil-A and Raising Cane's.
+- **Develop ownership-based procurement strategies:** Consider centralized purchasing opportunities for company-owned networks and franchisee purchasing arrangements for franchise-dominated chains.
+- **Investigate store contraction:** Analyze geographic performance, customer demand, operating costs, and franchisee profitability to understand store closure patterns.
+- **Identify supplier opportunities:** Assess expanding chains as potential procurement customers, considering geographic coverage, product compatibility, and expected profitability.
+
+#### 📌 Analytical Scope
+
+- 50 selected U.S. fast-food chains.
+- 2021 systemwide sales and store-level performance.
+- Store network changes between 2020 and 2021.
+- Sales concentration, unit productivity, franchise ownership, and network growth analysis.
+- Data quality validation, including a three-unit discrepancy between reported total stores and classified ownership counts.
+- Descriptive analysis rather than causal or profitability assessment.
+
+#### 🧩 Skills Demonstrated
+
+- Power BI Dashboard Development
+- DAX Measures & KPI Design
+- Data Preparation & Validation
+- Sales Concentration Analysis
+- Operational Performance Benchmarking
+- Franchise Ownership Analysis
+- Business Growth Analysis
+- Business Insight Generation
+- Data Storytelling
+
+**📂 Project Materials:**
+
+- [Dashboard Report (PDF)](fast-food-chain-analysis/Fast_Food_Chains_Analysis.pdf)
+- [Business Insights & Recommendations](fast-food-chain-analysis/insights.md)
+- [Dataset Source — Kaggle](https://www.kaggle.com/datasets/iamsouravbanerjee/top-50-fastfood-chains-in-usa)
+
+🔗 [**View Project**](fast-food-chain-analysis)
+
+---
+
 ## 🏅 Certificates
 
 - [SQL Certificates](./certificates/) — HackerRank SQL Basic, Intermediate, and Advanced certificates.
