@@ -117,11 +117,11 @@ The supplied workbook credits Kaggle. The public dataset and redistribution term
 
 | File | Description |
 |---|---|
+| [Power BI File](Fast_Food_Chains_Analysis.pbix) | Interactive Power BI dashboard |
 | [Dashboard PDF](Fast_Food_Chains_Analysis.pdf) | Complete dashboard report |
 | [Business Insights](insights.md) | Detailed findings and recommendations |
 | [Dashboard Page 1](01_sales_store_performance.png) | Sales and store performance |
 | [Dashboard Page 2](02_franchise_growth_strategy.png) | Franchise and growth strategy |
-
 ---
 
 **Author:** Nguyen Bich Tra
